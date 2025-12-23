@@ -1,0 +1,5 @@
+**NOTEPAD IS DEAD**
+
+**CORN IS FUEL**
+
+**HELL IS FULL**
